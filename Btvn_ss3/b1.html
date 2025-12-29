@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Đặt Lịch Tư Vấn</title>
+</head>
+<body>
+
+    <form>
+        <h1>Form Đặt Lịch Tư Vấn Học Tập</h1>
+
+        <label for="fullname">Họ và tên:</label>
+        <input type="text" id="fullname" name="fullname">
+        <br><br>
+
+        <label for="datetime">Chọn ngày giờ:</label>
+        <input type="datetime-local" id="datetime" name="appointment_time">
+        <br><br>
+
+        <label for="service">Loại dịch vụ:</label>
+        <select id="service" name="service">
+            <option value="tu-van">Tư vấn học tập</option>
+            <option value="huong-nghiep">Hướng nghiệp</option>
+        </select>
+        <br><br>
+
+        <label for="note">Ghi chú:</label>
+        <textarea id="note" name="note"></textarea>
+        <br><br>
+
+        <button type="submit">Đặt lịch</button>
+    </form>
+
+</body>
+</html>

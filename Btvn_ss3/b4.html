@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Thông Tin Căn Cước Công Dân</title>
+</head>
+<body>
+
+<form>
+    <table>
+        <tr>
+            <td><label for="fullname">Họ và tên:</label></td>
+            <td><input type="text" id="fullname" name="fullname"></td>
+        </tr>
+
+        <tr>
+            <td><label for="birth">Ngày sinh:</label></td>
+            <td><input type="date" id="birth" name="birth"></td>
+        </tr>
+
+        <tr>
+            <td>Giới tính:</td>
+            <td>
+                <input type="radio" id="nam" name="gioitinh" value="nam">
+                <label for="nam">Nam</label>
+                <input type="radio" id="nu" name="gioitinh" value="nu">
+                <label for="nu">Nữ</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="cccd">Số căn cước công dân:</label></td>
+            <td><input type="text" id="cccd" name="cccd"></td>
+        </tr>
+
+        <tr>
+            <td><label for="issue-date">Ngày cấp:</label></td>
+            <td><input type="date" id="issue-date" name="issue_date"></td>
+        </tr>
+
+        <tr>
+            <td><label for="issue-place">Nơi cấp:</label></td>
+            <td><input type="text" id="issue-place" name="issue_place"></td>
+        </tr>
+
+        <tr>
+            <td><label for="phone">Số điện thoại:</label></td>
+            <td><input type="tel" id="phone" name="phone"></td>
+        </tr>
+
+        <tr>
+            <td><label for="email">Email:</label></td>
+            <td><input type="email" id="email" name="email"></td>
+        </tr>
+
+        <tr>
+            <td><label for="address-permanent">Địa chỉ thường trú:</label></td>
+            <td>
+                <textarea id="address-permanent" name="address_permanent" rows="2" cols="30"></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="address-temporary">Địa chỉ tạm trú:</label></td>
+            <td>
+                <textarea id="address-temporary" name="address_temporary" rows="2" cols="30"></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Loại căn cước công dân:</td>
+            <td>
+                <input type="radio" id="new" name="cccd_type" value="new">
+                <label for="new">Căn cước công dân mới</label>
+                <input type="radio" id="old" name="cccd_type" value="old">
+                <label for="old">Căn cước công dân cũ</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="ethnic">Dân tộc:</label></td>
+            <td><input type="text" id="ethnic" name="ethnic"></td>
+        </tr>
+
+        <tr>
+            <td><label for="religion">Tôn giáo:</label></td>
+            <td><input type="text" id="religion" name="religion"></td>
+        </tr>
+
+        <tr>
+            <td><label for="nation">Quốc tịch:</label></td>
+            <td><input type="text" id="nation" name="nation" value="Việt Nam"></td>
+        </tr>
+
+        <tr>
+            <td><label for="parent-name">Họ tên cha/mẹ:</label></td>
+            <td><input type="text" id="parent-name" name="parent_name"></td>
+        </tr>
+
+        <tr>
+            <td><label for="parent-cccd">Số CMND/CCCD của cha/mẹ:</label></td>
+            <td><input type="text" id="parent-cccd" name="parent_cccd"></td>
+        </tr>
+
+        <tr>
+            <td><label for="city">Tỉnh/Thành phố:</label></td>
+            <td>
+                <select id="city" name="city">
+                    <!-- 6 thành phố trực thuộc Trung ương -->
+                    <option>Chọn Tỉnh/Thành phố</option>
+                    <option>Hà Nội</option>
+                    <option>TP. Hồ Chí Minh</option>
+                    <option>Hải Phòng</option>
+                    <option>Đà Nẵng</option>
+                    <option>Cần Thơ</option>
+                    <option>Huế</option>
+                    <!-- 28 tỉnh -->
+                    <option>Tuyên Quang</option>
+                    <option>Lào Cai</option>
+                    <option>Thái Nguyên</option>
+                    <option>Phú Thọ</option>
+                    <option>Bắc Ninh</option>
+                    <option>Hưng Yên</option>
+                    <option>Ninh Bình</option>
+                    <option>Quảng Trị</option>
+                    <option>Quảng Ngãi</option>
+                    <option>Gia Lai</option>
+                    <option>Khánh Hòa</option>
+                    <option>Lâm Đồng</option>
+                    <option>Đắk Lắk</option>
+                    <option>Đồng Nai</option>
+                    <option>Tây Ninh</option>
+                    <option>Vĩnh Long</option>
+                    <option>Đồng Tháp</option>
+                    <option>Cà Mau</option>
+                    <option>An Giang</option>
+                    <option>Quảng Ninh</option>
+                    <option>Thanh Hóa</option>
+                    <option>Nghệ An</option>
+                    <option>Hà Tĩnh</option>
+                    <option>Sơn La</option>
+                    <option>Lạng Sơn</option>
+                    <option>Cao Bằng</option>
+                    <option>Lai Châu</option>
+                    <option>Điện Biên</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><button type="submit">Gửi thông tin</button></td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
